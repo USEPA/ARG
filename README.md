@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # Description
 Code for data and models associated with PCR-based observations of Anitmicrobial Resistance Genes (ARGs) in water samples.
 
